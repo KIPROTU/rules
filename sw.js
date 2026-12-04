@@ -1,6 +1,6 @@
 /* KIPROTU 규정집 — 오프라인 지원
    규정 데이터를 고친 뒤에는 아래 VERSION 숫자를 하나 올려 주세요. */
-const VERSION = "kiprotu-v2";
+const VERSION = "kiprotu-v3";
 const CORE = ["./", "index.html", "rules-data.js", "manifest.webmanifest",
   "logo-en.png", "logo-ko.png", "icon-192.png", "icon-512.png", "apple-touch-icon.png", "favicon.png"];
 
